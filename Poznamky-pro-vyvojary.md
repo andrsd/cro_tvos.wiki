@@ -1,5 +1,3 @@
-# Poznamky pro vyvojare
-
 Aplikace pouziva [atvjs](https://github.com/emadalam/atvjs/) framework.
 
 V aplikaci je pribalen CGDWebServer, ktery bezi lokalne a serviruje JavaScript, ktery je vygenerovan webpack-serverem a pribalen do baliku aplikace.
